@@ -1,0 +1,18 @@
+# -- MacOS only
+.DS_Store
+
+# -- Xojo project files
+*.xojo_resources
+.*.xojo_uistate
+
+# -- Xojo obsolete files
+*.obsolete_*
+
+# -- Debug Folder
+Debug*/*
+
+# -- Remote debug archive
+Debug*.tar.gz
+
+# -- Xojo's Build
+Builds*
